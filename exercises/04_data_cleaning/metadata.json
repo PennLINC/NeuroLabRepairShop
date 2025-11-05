@@ -1,0 +1,9 @@
+{
+  "exercise": "04_data_cleaning",
+  "title": "Cleaning: motion censoring, outliers, and missing values",
+  "difficulty": "intermediate",
+  "emoji": "🔧🔧",
+  "pair_exercise": false,
+  "tags": ["cleaning", "qc", "motion", "outliers"]
+}
+

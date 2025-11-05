@@ -1,0 +1,9 @@
+{
+  "exercise": "10_functions_modularity",
+  "title": "Functions & Modularity: refactor ROI analysis",
+  "difficulty": "intermediate",
+  "emoji": "🔧🔧",
+  "pair_exercise": false,
+  "tags": ["functions", "refactor", "DRY"]
+}
+

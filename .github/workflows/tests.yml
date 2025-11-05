@@ -1,0 +1,25 @@
+name: tests
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.8"]  # INTENTIONALLY WRONG: should be 3.11
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      # INTENTIONALLY MISSING: dependency installation
+      - name: Run tests
+        run: |
+          pytest testsz -q  # INTENTIONALLY WRONG PATH AND COMMAND
+
