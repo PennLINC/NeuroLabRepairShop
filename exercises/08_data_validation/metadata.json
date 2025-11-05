@@ -1,0 +1,12 @@
+{
+    "exercise": "08_data_validation",
+    "title": "Validation: QC checks for demographics",
+    "difficulty": "intermediate",
+    "emoji": "🔧🔧",
+    "pair_exercise": false,
+    "tags": [
+        "validation",
+        "qc",
+        "schema"
+    ]
+}

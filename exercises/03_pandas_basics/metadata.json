@@ -1,0 +1,12 @@
+{
+    "exercise": "03_pandas_basics",
+    "title": "Pandas basics: columns, indexing, and filters",
+    "difficulty": "beginner",
+    "emoji": "🔧",
+    "pair_exercise": false,
+    "tags": [
+        "pandas",
+        "indexing",
+        "filtering"
+    ]
+}

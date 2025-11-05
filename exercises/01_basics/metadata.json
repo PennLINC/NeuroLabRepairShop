@@ -1,0 +1,13 @@
+{
+    "exercise": "01_basics",
+    "title": "Basics: parsing subject IDs and simple logic",
+    "difficulty": "beginner",
+    "emoji": "🔧",
+    "pair_exercise": true,
+    "tags": [
+        "python",
+        "strings",
+        "types",
+        "logic"
+    ]
+}

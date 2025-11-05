@@ -1,0 +1,12 @@
+{
+    "exercise": "02_file_io",
+    "title": "File I/O: robust CSV loading with paths and encodings",
+    "difficulty": "beginner",
+    "emoji": "🔧",
+    "pair_exercise": false,
+    "tags": [
+        "io",
+        "csv",
+        "paths"
+    ]
+}

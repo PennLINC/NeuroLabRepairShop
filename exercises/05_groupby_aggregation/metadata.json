@@ -1,0 +1,12 @@
+{
+    "exercise": "05_groupby_aggregation",
+    "title": "Groupby: developmental trajectories by age bins",
+    "difficulty": "intermediate",
+    "emoji": "🔧🔧",
+    "pair_exercise": false,
+    "tags": [
+        "pandas",
+        "groupby",
+        "bins"
+    ]
+}

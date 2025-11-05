@@ -1,0 +1,12 @@
+{
+    "exercise": "09_visualization",
+    "title": "Visualization: trajectories and connectivity heatmaps",
+    "difficulty": "intermediate",
+    "emoji": "🔧🔧",
+    "pair_exercise": true,
+    "tags": [
+        "matplotlib",
+        "seaborn",
+        "plots"
+    ]
+}

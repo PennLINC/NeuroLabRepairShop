@@ -1,0 +1,12 @@
+{
+    "exercise": "06_merging_datasets",
+    "title": "Merging: subject metrics with demographics and behavior",
+    "difficulty": "intermediate",
+    "emoji": "🔧🔧",
+    "pair_exercise": true,
+    "tags": [
+        "merge",
+        "join",
+        "pandas"
+    ]
+}
